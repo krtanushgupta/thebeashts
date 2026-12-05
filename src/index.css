@@ -1,0 +1,340 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --obsidian: #11100F;
+    --graphite: #292522;
+    --champagne: #E8D6B5;
+    --warm-beige: #D9C5A0;
+    --muted-bronze: #8F704B;
+    --casino-red: #E44235;
+    --muted-silver: #A9B5BC;
+    --glass-surface: rgba(255, 255, 255, 0.06);
+    --glass-border: rgba(255, 255, 255, 0.16);
+    --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    background-color: #11100F;
+    color: #E8D6B5;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #11100F;
+    color: #E8D6B5;
+    overflow-x: clip;
+    letter-spacing: 0.005em;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ============================================================================
+   NOW ERA (ORIGINAL LUXURY LIQUID DISTORTION & GLASSMORPHISM)
+   ============================================================================ */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.075) 0%,
+    rgba(217, 197, 160, 0.03) 50%,
+    rgba(255, 255, 255, 0.045) 100%
+  );
+  backdrop-filter: blur(20px) saturate(145%) contrast(1.04);
+  -webkit-backdrop-filter: blur(20px) saturate(145%) contrast(1.04);
+  border: 1px solid rgba(232, 214, 181, 0.18);
+  box-shadow:
+    0 24px 60px -20px rgba(0, 0, 0, 0.78),
+    inset 0 1px 0 0 rgba(232, 214, 181, 0.22),
+    inset 0 -1px 0 0 rgba(143, 112, 75, 0.12);
+}
+
+.glass-panel-subtle {
+  background: rgba(255, 255, 255, 0.045);
+  backdrop-filter: blur(14px) saturate(130%);
+  -webkit-backdrop-filter: blur(14px) saturate(130%);
+  border: 1px solid rgba(232, 214, 181, 0.14);
+}
+
+.liquid-chrome-text {
+  background: linear-gradient(
+    125deg,
+    #F7EFE1 0%,
+    #E8D6B5 26%,
+    #8F704B 50%,
+    #F5EAD6 74%,
+    #D9C5A0 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.liquid-border-sheen {
+  position: relative;
+}
+
+.liquid-border-sheen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(232, 214, 181, 0.42) 0%,
+    rgba(143, 112, 75, 0.18) 45%,
+    rgba(217, 197, 160, 0.26) 100%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+@keyframes liquidMorph {
+  0%, 100% {
+    border-radius: 44% 56% 62% 38% / 45% 39% 61% 55%;
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    border-radius: 58% 42% 40% 60% / 55% 60% 40% 45%;
+    transform: translate3d(6px, -6px, 0) rotate(6deg);
+  }
+}
+
+.animate-liquid-morph {
+  animation: liquidMorph 12s ease-in-out infinite;
+}
+
+/* ============================================================================
+   DROP 4/8: TIME MACHINE — ERA 1999 (RETRO INTERNET / DIAL-UP)
+   ============================================================================ */
+body.era-1999 {
+  font-family: "Comic Sans MS", "Times New Roman", serif !important;
+  background-color: #000080 !important;
+  background-image:
+    radial-gradient(#ffff00 1px, transparent 1px),
+    radial-gradient(#00ffff 1px, transparent 1px) !important;
+  background-size: 36px 36px !important;
+  background-position: 0 0, 18px 18px !important;
+  color: #ffff00 !important;
+}
+
+body.era-1999 .font-display,
+body.era-1999 h1,
+body.era-1999 h2,
+body.era-1999 h3 {
+  font-family: "Comic Sans MS", "Times New Roman", serif !important;
+  letter-spacing: 0.02em !important;
+}
+
+body.era-1999 .liquid-chrome-text {
+  background: none !important;
+  -webkit-text-fill-color: #ffff00 !important;
+  color: #ffff00 !important;
+  text-shadow: 3px 3px 0px #ff0000 !important;
+}
+
+body.era-1999 .glass-panel,
+body.era-1999 .glass-panel-subtle {
+  background: #c0c0c0 !important;
+  color: #000000 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-radius: 0px !important;
+  border-top: 3px solid #ffffff !important;
+  border-left: 3px solid #ffffff !important;
+  border-right: 3px solid #404040 !important;
+  border-bottom: 3px solid #404040 !important;
+  box-shadow: 6px 6px 0px #000000 !important;
+}
+
+body.era-1999 .glass-panel *,
+body.era-1999 .glass-panel-subtle * {
+  color: #000080;
+}
+
+body.era-1999 .glass-panel button,
+body.era-1999 header button,
+body.era-1999 main button {
+  border-radius: 0px !important;
+  border-top: 2px solid #ffffff !important;
+  border-left: 2px solid #ffffff !important;
+  border-right: 2px solid #404040 !important;
+  border-bottom: 2px solid #404040 !important;
+  background: #dfdfdf !important;
+  color: #000000 !important;
+  box-shadow: none !important;
+}
+
+body.era-1999 .liquid-border-sheen::before {
+  display: none !important;
+}
+
+body.era-1999 header,
+body.era-1999 aside {
+  background: #008080 !important;
+  backdrop-filter: none !important;
+  border-color: #ffffff !important;
+}
+
+@keyframes marquee1999 {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.era-1999-marquee {
+  animation: marquee1999 16s linear infinite;
+}
+
+/* ============================================================================
+   DROP 4/8: TIME MACHINE — ERA 2010 (WEB 2.0 GLOSSY GRADIENTS)
+   ============================================================================ */
+body.era-2010 {
+  font-family: "Trebuchet MS", "Lucida Grande", Verdana, sans-serif !important;
+  background: linear-gradient(180deg, #dce9f9 0%, #eef4fb 45%, #c8dcf2 100%) !important;
+  color: #1d3557 !important;
+}
+
+body.era-2010 .font-display,
+body.era-2010 h1,
+body.era-2010 h2,
+body.era-2010 h3 {
+  font-family: "Trebuchet MS", "Lucida Grande", sans-serif !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+body.era-2010 .liquid-chrome-text {
+  background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 52%, #1e40af 100%) !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+}
+
+body.era-2010 .glass-panel,
+body.era-2010 .glass-panel-subtle {
+  background: linear-gradient(180deg, #ffffff 0%, #f1f5fb 52%, #e2ebf7 100%) !important;
+  color: #1e293b !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-radius: 14px !important;
+  border: 1px solid #9ab8df !important;
+  box-shadow:
+    0 8px 20px rgba(30, 64, 175, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 1) !important;
+}
+
+body.era-2010 .glass-panel *,
+body.era-2010 .glass-panel-subtle * {
+  color: #1e293b;
+}
+
+body.era-2010 header,
+body.era-2010 aside {
+  background: linear-gradient(180deg, #4b7bc4 0%, #2a5298 100%) !important;
+  border-color: #1d3a6e !important;
+  backdrop-filter: none !important;
+}
+
+body.era-2010 header a,
+body.era-2010 header button,
+body.era-2010 header span,
+body.era-2010 aside button,
+body.era-2010 aside p,
+body.era-2010 aside span {
+  color: #ffffff !important;
+}
+
+body.era-2010 main button[data-runaway-btn="true"],
+body.era-2010 main button.bg-\[\#E44235\] {
+  background: linear-gradient(180deg, #84cc16 0%, #4d7c0f 52%, #3f6212 100%) !important;
+  border: 1px solid #365314 !important;
+  color: #ffffff !important;
+  box-shadow:
+    0 4px 10px rgba(63, 98, 18, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65) !important;
+}
+
+/* ============================================================================
+   DROP 4/8: TIME MACHINE — ERA 2077 (FUTURISTIC CYBERPUNK)
+   ============================================================================ */
+body.era-2077 {
+  font-family: "Orbitron", "JetBrains Mono", sans-serif !important;
+  background-color: #05020d !important;
+  background-image:
+    linear-gradient(rgba(0, 245, 212, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 0, 127, 0.06) 1px, transparent 1px) !important;
+  background-size: 40px 40px !important;
+  color: #00f5d4 !important;
+}
+
+body.era-2077 .font-display,
+body.era-2077 h1,
+body.era-2077 h2,
+body.era-2077 h3 {
+  font-family: "Orbitron", sans-serif !important;
+  text-shadow: 0 0 14px rgba(0, 245, 212, 0.45);
+}
+
+body.era-2077 .liquid-chrome-text {
+  background: linear-gradient(90deg, #00f5d4 0%, #f15bb5 50%, #fee440 100%) !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+}
+
+body.era-2077 .glass-panel,
+body.era-2077 .glass-panel-subtle {
+  background: rgba(11, 5, 28, 0.84) !important;
+  border: 1px solid #00f5d4 !important;
+  box-shadow:
+    0 0 24px -6px rgba(0, 245, 212, 0.45),
+    inset 0 0 18px rgba(241, 91, 181, 0.14) !important;
+}
+
+body.era-2077 header,
+body.era-2077 aside {
+  background: rgba(7, 3, 18, 0.92) !important;
+  border-color: rgba(241, 91, 181, 0.5) !important;
+}
+
+body.era-2077 main button[data-runaway-btn="true"],
+body.era-2077 main button.bg-\[\#E44235\] {
+  background: linear-gradient(90deg, #f15bb5 0%, #9b5de5 100%) !important;
+  border: 1px solid #00f5d4 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 22px rgba(241, 91, 181, 0.65) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-liquid-morph,
+  .era-1999-marquee {
+    animation: none !important;
+  }
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #11100F;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(143, 112, 75, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 214, 181, 0.5);
+}

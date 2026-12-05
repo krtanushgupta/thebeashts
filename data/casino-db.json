@@ -1,0 +1,511 @@
+{
+  "players": [
+    {
+      "id": "usr_elena",
+      "playerCode": "BSH-1001",
+      "name": "Elena Vance",
+      "email": "elena@thebeashts.club",
+      "passwordHash": "bbb2dd779736d7f0f5b88636e6a98ab428950fd83ad916d1054383b5dcb024e66d89c943428f3ae7da36b43b059e2d1432eb64c23d785d4cce4964beddf723b1",
+      "passwordSalt": "a4e6c4279b9238f0c08e6013661b3121",
+      "role": "player",
+      "status": "vip",
+      "chips": 18450,
+      "wins": 42,
+      "gamesPlayed": 68,
+      "biggestWin": 4200,
+      "houseTitle": "Obsidian Patron",
+      "joinedAt": "2026-12-03T17:42:12.747Z"
+    },
+    {
+      "id": "usr_julian",
+      "playerCode": "BSH-1004",
+      "name": "Julian Mercer",
+      "email": "julian@thebeashts.club",
+      "passwordHash": "65fa39b6c4c556d4a1b284b75515d1da637b4e647f6e2e2fcf685bdf727f9f7511dbb6e30b0af333436c881dc040fedd2d0d94227b4a0a900b18c67b757930d4",
+      "passwordSalt": "282ec52d78220e767f2fbfe241a910df",
+      "role": "player",
+      "status": "vip",
+      "chips": 14920,
+      "wins": 36,
+      "gamesPlayed": 61,
+      "biggestWin": 3500,
+      "houseTitle": "Chrome Sovereign",
+      "joinedAt": "2026-12-03T19:42:12.747Z"
+    },
+    {
+      "id": "usr_sora",
+      "playerCode": "BSH-1009",
+      "name": "Sora Takahashi",
+      "email": "sora@thebeashts.club",
+      "passwordHash": "b1dfb3fcd847ec4a06dcb2bffaf197ed6989862a8fa136ed9d52992369e1ba0dc65a3dcc240b244d147c5cf686b0a4120e6cdfc2faab894145e7571d74949af8",
+      "passwordSalt": "a9707011cfd44c16900ec8eceaf8c824",
+      "role": "player",
+      "status": "active",
+      "chips": 11280,
+      "wins": 29,
+      "gamesPlayed": 54,
+      "biggestWin": 2400,
+      "houseTitle": "Velvet Tactician",
+      "joinedAt": "2026-12-03T21:42:12.747Z"
+    },
+    {
+      "id": "usr_marcus",
+      "playerCode": "BSH-1012",
+      "name": "Marcus Sterling",
+      "email": "marcus@thebeashts.club",
+      "passwordHash": "2f1d595a6e087409441be7fcfbddab78c48606dc1840ee271d5bde649eef4a82b4c8a0abd6ad3ed39f21c2abf9f887fe2739802a1dc46f199d0720709ec08e1c",
+      "passwordSalt": "990aa72ffb28771f318bdcaef720689b",
+      "role": "player",
+      "status": "active",
+      "chips": 8740,
+      "wins": 21,
+      "gamesPlayed": 44,
+      "biggestWin": 1850,
+      "houseTitle": "Midnight Guild",
+      "joinedAt": "2026-12-03T22:42:12.747Z"
+    },
+    {
+      "id": "usr_nadia",
+      "playerCode": "BSH-1018",
+      "name": "Nadia Al-Mansoor",
+      "email": "nadia@thebeashts.club",
+      "passwordHash": "241cb6058e4257c217a7969f9c07b0af73763d2d5a3248a4e3c87ca4395722ba11d5818fb7fdade70106960905e1ad56177290a35551cf6209cd872d2dff89d9",
+      "passwordSalt": "9b246e5eb83bbcc13c2edfacc89561a5",
+      "role": "player",
+      "status": "active",
+      "chips": 6410,
+      "wins": 17,
+      "gamesPlayed": 38,
+      "biggestWin": 1200,
+      "houseTitle": "Champagne Circle",
+      "joinedAt": "2026-12-04T00:42:12.747Z"
+    },
+    {
+      "id": "usr_guest",
+      "playerCode": "BSH-2048",
+      "name": "Aria Chen",
+      "email": "guest@thebeashts.club",
+      "passwordHash": "d6ced41d949e6d6a426b6b312c2a2e832b1afd263a74af0171d65c35d49783f4d80ae25b523d9aae21b0038431ecc17ca69052c53f5aa555b299ca5cf176eeb4",
+      "passwordSalt": "a773f9343512f33aec44306bcba8f176",
+      "role": "player",
+      "status": "active",
+      "chips": 3900,
+      "wins": 10,
+      "gamesPlayed": 19,
+      "biggestWin": 900,
+      "houseTitle": "Fest Challenger",
+      "joinedAt": "2026-12-04T03:42:12.747Z"
+    },
+    {
+      "id": "usr_admin",
+      "playerCode": "BSH-0001",
+      "name": "Director Moreau",
+      "email": "admin@thebeashts.club",
+      "passwordHash": "1c5b6fada59cb93d088fb1dfeb86a8c8a67d9105c5e9d74bad362c15c3b8a135a6b4c23ffa3110443718802e1e1a76e4a32e6a323260942a1e5b798a189ee24d",
+      "passwordSalt": "f7c4732a788ce47f4d5b59e05bdea476",
+      "role": "admin",
+      "status": "vip",
+      "chips": 25000,
+      "wins": 14,
+      "gamesPlayed": 20,
+      "biggestWin": 5000,
+      "houseTitle": "Pit Director",
+      "joinedAt": "2026-12-03T07:42:12.747Z"
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl_bj_01",
+      "code": "BJ-01",
+      "name": "Obsidian Blackjack Salon",
+      "game": "blackjack",
+      "minBet": 50,
+      "maxBet": 2500,
+      "currentPlayers": 3,
+      "maxPlayers": 6,
+      "status": "open",
+      "dealerName": "Croupier Rhea",
+      "occupantIds": [
+        "usr_elena",
+        "usr_julian",
+        "usr_sora"
+      ]
+    },
+    {
+      "id": "tbl_bj_02",
+      "code": "BJ-02",
+      "name": "High-Limit Velvet 21",
+      "game": "blackjack",
+      "minBet": 250,
+      "maxBet": 5000,
+      "currentPlayers": 5,
+      "maxPlayers": 5,
+      "status": "occupied",
+      "dealerName": "Croupier Mateo",
+      "occupantIds": [
+        "usr_marcus",
+        "usr_nadia"
+      ]
+    },
+    {
+      "id": "tbl_rl_01",
+      "code": "RL-01",
+      "name": "Liquid Chrome Roulette",
+      "game": "roulette",
+      "minBet": 25,
+      "maxBet": 3000,
+      "currentPlayers": 4,
+      "maxPlayers": 8,
+      "status": "open",
+      "dealerName": "Croupier Astrid",
+      "occupantIds": [
+        "usr_elena",
+        "usr_guest"
+      ]
+    },
+    {
+      "id": "tbl_bc_01",
+      "code": "BC-01",
+      "name": "Champagne Punto Banco",
+      "game": "baccarat",
+      "minBet": 100,
+      "maxBet": 4000,
+      "currentPlayers": 2,
+      "maxPlayers": 7,
+      "status": "open",
+      "dealerName": "Croupier Laurent",
+      "occupantIds": [
+        "usr_julian"
+      ]
+    },
+    {
+      "id": "tbl_dc_01",
+      "code": "DC-01",
+      "name": "Smoked Glass Dice Vault",
+      "game": "dice",
+      "minBet": 25,
+      "maxBet": 2000,
+      "currentPlayers": 3,
+      "maxPlayers": 8,
+      "status": "open",
+      "dealerName": "Croupier Kai",
+      "occupantIds": [
+        "usr_sora",
+        "usr_nadia"
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "act_3d4c3ed5",
+      "playerId": "usr_guest",
+      "playerName": "Aria Chen",
+      "game": "dice",
+      "tableName": "Smoked Glass Dice Vault",
+      "wager": 50,
+      "delta": 50,
+      "balanceAfter": 3900,
+      "outcome": "win",
+      "summary": "Rolled 5 + 5 = 10 — OVER7 cleared 100 chips.",
+      "createdAt": "2026-12-04T07:42:17.891Z"
+    },
+    {
+      "id": "act_01",
+      "playerId": "usr_guest",
+      "playerName": "Aria Chen",
+      "game": "blackjack",
+      "tableName": "Obsidian Blackjack Salon",
+      "wager": 200,
+      "delta": 300,
+      "balanceAfter": 3850,
+      "outcome": "win",
+      "summary": "Natural Blackjack (21) against Dealer 19",
+      "createdAt": "2026-12-04T07:17:12.747Z"
+    },
+    {
+      "id": "act_02",
+      "playerId": "usr_guest",
+      "playerName": "Aria Chen",
+      "game": "roulette",
+      "tableName": "Liquid Chrome Roulette",
+      "wager": 150,
+      "delta": 150,
+      "balanceAfter": 3550,
+      "outcome": "win",
+      "summary": "Red 18 hit on Even-Money Red wager",
+      "createdAt": "2026-12-04T06:50:12.747Z"
+    },
+    {
+      "id": "act_03",
+      "playerId": "usr_guest",
+      "playerName": "Aria Chen",
+      "game": "baccarat",
+      "tableName": "Champagne Punto Banco",
+      "wager": 250,
+      "delta": -250,
+      "balanceAfter": 3400,
+      "outcome": "loss",
+      "summary": "Banker 8 edged Player 6",
+      "createdAt": "2026-12-04T06:07:12.747Z"
+    },
+    {
+      "id": "act_04",
+      "playerId": "usr_elena",
+      "playerName": "Elena Vance",
+      "game": "roulette",
+      "tableName": "Liquid Chrome Roulette",
+      "wager": 120,
+      "delta": 4200,
+      "balanceAfter": 18450,
+      "outcome": "win",
+      "summary": "Straight Up 17 landed at 35:1",
+      "createdAt": "2026-12-04T07:24:12.747Z"
+    },
+    {
+      "id": "act_05",
+      "playerId": "usr_julian",
+      "playerName": "Julian Mercer",
+      "game": "baccarat",
+      "tableName": "Champagne Punto Banco",
+      "wager": 1000,
+      "delta": 1000,
+      "balanceAfter": 14920,
+      "outcome": "win",
+      "summary": "Player Natural 9 cleared table",
+      "createdAt": "2026-12-04T07:00:12.747Z"
+    }
+  ],
+  "settings": {
+    "startingChips": 2500
+  },
+  "interviewQuestions": [
+    {
+      "id": "iq_01",
+      "prompt": "Why should Apex Syndicate hire you over a chrome-plated toaster?",
+      "difficulty": "normal",
+      "answers": [
+        {
+          "id": "iq_01_w",
+          "text": "Because a toaster only pops under pressure—I count cards while burning yours.",
+          "tier": "witty",
+          "reaction": "Tch. Sharp tongue. Watch it doesn’t slice your own confidence."
+        },
+        {
+          "id": "iq_01_s",
+          "text": "I am a fast learner with strong teamwork and communication skills.",
+          "tier": "safe",
+          "reaction": "Did you copy that from a 2012 résumé template? Boring."
+        },
+        {
+          "id": "iq_01_c",
+          "text": "Actually, I brought my own sourdough if the toaster gets the job.",
+          "tier": "cringe",
+          "reaction": "Security, escort this bakery enthusiast near the exit."
+        }
+      ]
+    },
+    {
+      "id": "iq_02",
+      "prompt": "A VIP guest accuses our roulette wheel of favouring crimson. Your move?",
+      "difficulty": "normal",
+      "answers": [
+        {
+          "id": "iq_02_w",
+          "text": "Invite them to bet black—then charge them admission for the statistics lesson.",
+          "tier": "witty",
+          "reaction": "Ruthless. Almost ruthless enough for Apex Syndicate."
+        },
+        {
+          "id": "iq_02_s",
+          "text": "Apologise politely and escalate the complaint to my shift supervisor.",
+          "tier": "safe",
+          "reaction": "Passing the buck already? My patience is thinning."
+        },
+        {
+          "id": "iq_02_c",
+          "text": "Whisper that the wheel is haunted by my ex and offer a tarot reading.",
+          "tier": "cringe",
+          "reaction": "I am physically regretting scheduling this interview."
+        }
+      ]
+    },
+    {
+      "id": "iq_03",
+      "prompt": "Explain a time you turned a disaster into pure profit.",
+      "difficulty": "easy",
+      "answers": [
+        {
+          "id": "iq_03_w",
+          "text": "Our server crashed mid-fest, so I charged guests 50 chips to bet on when it’d reboot.",
+          "tier": "witty",
+          "reaction": "Monetising downtime? Alright, you have my undivided annoyance."
+        },
+        {
+          "id": "iq_03_s",
+          "text": "I stayed calm, documented the bug, and followed the standard checklist.",
+          "tier": "safe",
+          "reaction": "Competent. Sleep-inducingly competent."
+        },
+        {
+          "id": "iq_03_c",
+          "text": "I unplugged the Wi-Fi so nobody could see my losing streak.",
+          "tier": "cringe",
+          "reaction": "That isn’t crisis management, that’s sabotage with extra steps."
+        }
+      ]
+    },
+    {
+      "id": "iq_04",
+      "prompt": "How do you handle a player trying to bribe you with virtual chips?",
+      "difficulty": "normal",
+      "answers": [
+        {
+          "id": "iq_04_w",
+          "text": "Take the chips as a \"table audit fee,\" then deal them a 16 against my Ace.",
+          "tier": "witty",
+          "reaction": "Cold-blooded compliance. You’re making me sweat."
+        },
+        {
+          "id": "iq_04_s",
+          "text": "Firmly decline and remind them of the Fest Casino Night code of conduct.",
+          "tier": "safe",
+          "reaction": "Textbook. Let’s see if textbooks survive Friday night."
+        },
+        {
+          "id": "iq_04_c",
+          "text": "Ask if they accept Dogecoin or expired cafeteria coupons instead.",
+          "tier": "cringe",
+          "reaction": "Please stop talking. My clipboard is losing respect for both of us."
+        }
+      ]
+    },
+    {
+      "id": "iq_05",
+      "prompt": "The Beashts calls you \"adequate.\" What does Apex Syndicate get instead?",
+      "difficulty": "hard",
+      "answers": [
+        {
+          "id": "iq_05_w",
+          "text": "Someone who treats \"adequate\" as an insult and turns every salon into a spotlight.",
+          "tier": "witty",
+          "reaction": "Bold claim. Let’s see if your composure backs it up."
+        },
+        {
+          "id": "iq_05_s",
+          "text": "I show up on time, wear the badge, and never miss a shift.",
+          "tier": "safe",
+          "reaction": "Attendance is a baseline, not a personality."
+        },
+        {
+          "id": "iq_05_c",
+          "text": "I can juggle three plastic chips while humming elevator jazz.",
+          "tier": "cringe",
+          "reaction": "Wrong kind of circus, candidate."
+        }
+      ]
+    },
+    {
+      "id": "iq_06",
+      "prompt": "Final audit: if two players tie in Punto Banco, who owns the tension?",
+      "difficulty": "normal",
+      "answers": [
+        {
+          "id": "iq_06_w",
+          "text": "The house—because both players now think the next hand owes them double.",
+          "tier": "witty",
+          "reaction": "Psychologically accurate. Dangerous answer."
+        },
+        {
+          "id": "iq_06_s",
+          "text": "Nobody wins or loses; Player and Banker stakes are pushed cleanly.",
+          "tier": "safe",
+          "reaction": "Correct rulebook answer. Zero charisma."
+        },
+        {
+          "id": "iq_06_c",
+          "text": "Whoever screams \"TIE!\" loudest gets the dealer’s chair.",
+          "tier": "cringe",
+          "reaction": "No. Just no. Next question before I combust."
+        }
+      ]
+    },
+    {
+      "id": "iq_07",
+      "prompt": "You catch someone inspecting the liquid glass shaders for hidden card tells.",
+      "difficulty": "hard",
+      "answers": [
+        {
+          "id": "iq_07_w",
+          "text": "Increase the displacement ripple—let them read optical caustics until sunrise.",
+          "tier": "witty",
+          "reaction": "Weaponising WebGL against card counters? Diabolical."
+        },
+        {
+          "id": "iq_07_s",
+          "text": "Politely ask them to keep their hands away from the display.",
+          "tier": "safe",
+          "reaction": "Polite. The Syndicate rarely hires polite."
+        },
+        {
+          "id": "iq_07_c",
+          "text": "Lick the glass to prove it isn’t real water.",
+          "tier": "cringe",
+          "reaction": "I am deducting points from humanity itself."
+        }
+      ]
+    },
+    {
+      "id": "iq_08",
+      "prompt": "What is your biggest weakness under a ten-second shot clock?",
+      "difficulty": "easy",
+      "answers": [
+        {
+          "id": "iq_08_w",
+          "text": "I answer so fast interviewers usually run out of patience before I run out of nerve.",
+          "tier": "witty",
+          "reaction": "Was that a threat? Because it sounded suspiciously effective."
+        },
+        {
+          "id": "iq_08_s",
+          "text": "Sometimes I double-check my work too carefully before submitting.",
+          "tier": "safe",
+          "reaction": "The oldest cliché in corporate history."
+        },
+        {
+          "id": "iq_08_c",
+          "text": "Counting past seven without taking my shoes off.",
+          "tier": "cringe",
+          "reaction": "Keep your shoes on and lower your expectations."
+        }
+      ]
+    }
+  ],
+  "interviewRecords": [],
+  "feedbackRecords": [
+    {
+      "id": "fb_01",
+      "authorName": "Aarav Mehta",
+      "raw": "V;1775232900;L2F2YXRhcnMvYXZhdGFyLTEuc3Zn;!nohtakcah elohw eht elots retnab weivretni s'msirP emadaM dna sdrac ssalg diuqil ehT"
+    },
+    {
+      "id": "fb_02",
+      "authorName": "Rhea Kapoor",
+      "raw": "IV;1775225400;L2F2YXRhcnMvYXZhdGFyLTIuc3Zn;Blackjack dealt cleanly and the 1999 Time Machine mode made our whole table laugh."
+    },
+    {
+      "id": "fb_03",
+      "authorName": "Kabir Nair",
+      "raw": "III;1775218200;L2F2YXRhcnMvYXZhdGFyLTMuc3Zn;Roulette payouts feel crisp, though that runaway button tested my patience three times."
+    },
+    {
+      "id": "fb_04",
+      "authorName": "Sanya Verma",
+      "raw": "V;1775211000;L2F2YXRhcnMvYXZhdGFyLTQuc3Zn;Barnaby noticed I switched tabs and gave me grief for ten seconds. Best mascot on campus."
+    },
+    {
+      "id": "fb_05",
+      "authorName": "Devansh Joshi",
+      "raw": "II;1775203800;L2F2YXRhcnMvYXZhdGFyLTUuc3Zn;Dice Vault wiped half my virtual bankroll in two rolls and Madame Prism fired me."
+    }
+  ]
+}

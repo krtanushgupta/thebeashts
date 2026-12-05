@@ -1,0 +1,6 @@
+{
+  "name": "FEST CASINO NIGHT",
+  "description": "Futuristic liquid-distortion and glassmorphism digital casino experience with physics-driven interactions and live table play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
